@@ -1,0 +1,19 @@
+{
+  "name": "붕세권 사장님",
+  "short_name": "붕세권 사장님",
+  "description": "붕어빵을 구워 팔고 가게를 키워 전국 프랜차이즈를 만드는 세로형 타이쿤 게임",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E142B",
+  "theme_color": "#17203F",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

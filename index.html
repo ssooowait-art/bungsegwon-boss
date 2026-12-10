@@ -3396,7 +3396,8 @@ const UI = {
     sign.textContent = `붕세권 본점 · ${TIERS[S.tier].name}`;
     sign.classList.toggle('neon', !!S.decor.sign);
     $('#s-bulbs').classList.toggle('on', S.tier >= 1 || !!S.decor.lights);
-    const D = { heater: 'left:34px;bottom:16px;width:22px;color:#FF9A4D', tree: 'left:2px;bottom:16px;width:32px;color:#43B581', speaker: 'right:58px;top:76px;width:20px;color:#C9D3EA', board: 'right:32px;top:76px;width:20px;color:#F5DDBB', photo: 'right:6px;top:76px;width:20px;color:#FFD76A' };
+    // 난로 · 트리는 오른쪽 아래에 둔다 (왼쪽 아래는 판매 알바가 기다리는 자리라 가려진다)
+    const D = { heater: 'right:34px;bottom:16px;width:22px;color:#FF9A4D', tree: 'right:2px;bottom:16px;width:32px;color:#43B581', speaker: 'right:58px;top:76px;width:20px;color:#C9D3EA', board: 'right:32px;top:76px;width:20px;color:#F5DDBB', photo: 'right:6px;top:76px;width:20px;color:#FFD76A' };
     $('#decor').innerHTML = DECOR.filter(d => S.decor[d.id] && D[d.id]).map(d => `<span style="${D[d.id]}">${this.pi(d.icon)}</span>`).join('');
     this.weatherFx(); this.priceBoard();
     const q = $('#queue'); q.innerHTML = '';
